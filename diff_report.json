@@ -1,18 +1,12 @@
 {
   "summary": {
-    "total_old": 13784,
+    "total_old": 13783,
     "total_new": 13783,
     "added": 0,
-    "removed": 1,
+    "removed": 0,
     "modified": 0
   },
   "added": [],
-  "removed": [
-    {
-      "question_hash": "e2bd42adb45fbad88a5e7481980a9b3910dc8de5abf7263de9ca1e4545bf4755",
-      "question": "サポート「サーファー」を使って、テツノブジンexをバトル場に出したとき、特性「タキオンビット」の効果で相手のポケモンをきぜつさせました。この場合、サポート「サーファー」の効果で山札を引くのと、サイドをとるのとではどちらを先におこないますか？",
-      "answer": "先に、サポート「サーファー」の効果で、自分の手札が5枚になるように、山札を引きます。"
-    }
-  ],
+  "removed": [],
   "modified": []
 }
